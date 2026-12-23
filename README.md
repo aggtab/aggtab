@@ -2,7 +2,7 @@
 
 <h3 align="center">Tentang aku</h3>
 
-<p align="center">Namaku Muhamad Anggito Abimanyu, biasa dipanggil Gio. Aku mahasiswa Fasilkom UI angkatan 2026 yang dari dulu suka matematika. Sekarang aku tertarik ke product management serta data science &amp; AI.</p>
+<p align="center">Namaku Muhamad Anggito Abimanyu, biasa dipanggil Gio.</p>
 
 <h3 align="center">Project</h3>
 
