@@ -12,6 +12,14 @@ Namaku Muhamad Anggito Abimanyu, biasa dipanggil Gio.
 
 <br clear="both">
 
+<h2 align="center">Connect</h2>
+
+<p align="center">
+<a href="https://www.instagram.com/aggtab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/instagram-gelap.svg"><img src="./assets/instagram-terang.svg" height="46" alt="Instagram"></picture></a>
+<a href="https://www.linkedin.com/in/muhamad-anggito-abimanyu-93a41142b"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-gelap.svg"><img src="./assets/linkedin-terang.svg" height="46" alt="LinkedIn"></picture></a>
+<a href="mailto:aggtab29@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/email-gelap.svg"><img src="./assets/email-terang.svg" height="46" alt="Email"></picture></a>
+</p>
+
 <h2 align="center">Alat yang aku pakai</h2>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/alat-gelap.svg"><img src="./assets/alat-terang.svg" width="100%" alt="Python, FastAPI, OpenCV, TypeScript, React, Git, GitHub Actions"></picture>
