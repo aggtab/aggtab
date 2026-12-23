@@ -1,8 +1,8 @@
-<img src="./assets/banner.gif" width="100%" alt="Halo, aku Gio. Kereta malam pixel art melaju di tengah kota bersalju, ekornya pecah jadi garis glitch, dan seekor kucing oren duduk di dekat jendela.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-gelap.gif"><img src="./assets/banner-terang.gif" width="100%" alt="Halo, aku Gio. Kereta pixel art melaju di tengah kota bersalju, ekornya pecah jadi garis glitch, dan seekor kucing oren duduk di dekat jendela."></picture>
 
 <h2 align="center">Tentang aku</h2>
 
-<img src="./assets/kucing.gif" align="right" width="280" alt="Kucing oren pixel yang sebagian badannya pecah jadi glitch">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kucing-gelap.gif"><img src="./assets/kucing-terang.gif" align="right" width="280" alt="Kucing oren pixel yang sebagian badannya pecah jadi glitch"></picture>
 
 Namaku Muhamad Anggito Abimanyu, biasa dipanggil Gio.
 
@@ -14,10 +14,10 @@ Namaku Muhamad Anggito Abimanyu, biasa dipanggil Gio.
 
 <h2 align="center">Alat yang aku pakai</h2>
 
-<img src="./assets/alat.svg" width="100%" alt="Python, FastAPI, OpenCV, TypeScript, React, Git, GitHub Actions">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/alat-gelap.svg"><img src="./assets/alat-terang.svg" width="100%" alt="Python, FastAPI, OpenCV, TypeScript, React, Git, GitHub Actions"></picture>
 
 <h2 align="center">Kontribusiku di CekDulu</h2>
 
-<img src="./assets/angka.svg" width="100%" alt="14 commit, 2.646 baris kode, 6 file tes. Python 71%, TypeScript 20%, CSS 9%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/angka-gelap.svg"><img src="./assets/angka-terang.svg" width="100%" alt="14 commit, 2.646 baris kode, 6 file tes. Python 71%, TypeScript 20%, CSS 9%"></picture>
 
 <p align="center"><sub>Dihitung dari riwayat commit, Desember 2026.</sub></p>
